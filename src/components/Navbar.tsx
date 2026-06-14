@@ -1,4 +1,4 @@
-import Logo from "@/components/Logo";
+import Image from "next/image";
 
 const navLinks = [
   { label: "About", href: "https://www.actomate.ai/", active: false, external: true },
@@ -20,7 +20,14 @@ export default function Navbar() {
         className="mx-auto flex h-[72px] max-w-[1320px] items-center justify-between px-6"
       >
         <a href="#top" className="shrink-0" aria-label="Actomate home">
-          <Logo size={24} showText />
+          <Image
+            src="/hero/actomate-logo.jpeg"
+            alt="Actomate"
+            width={600}
+            height={71}
+            priority
+            className="h-8 w-auto"
+          />
         </a>
 
         <ul className="hidden items-center gap-6 md:flex">

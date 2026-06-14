@@ -3,7 +3,7 @@ import Card from "@/components/Card";
 import Reveal from "@/components/Reveal";
 
 const topics = [
-  { label: "VLOOKUP & XLOOKUP", featured: true },
+  { label: "LOOKUP", featured: true },
   { label: "PivotTables", featured: true },
   { label: "PivotCharts", featured: true },
   { label: "Macros & VBA", featured: true },
@@ -30,7 +30,7 @@ const levels = [
       "Basic Data Formatting",
       "Introductory Formulas",
       "Sorting and Filtering Data",
-      "VLOOKUP",
+      "LOOKUP",
     ],
   },
   {
@@ -44,7 +44,7 @@ const levels = [
       "Conditional and logical functions",
       "3D references",
       "Workbook Linking",
-      "VLOOKUP",
+      "LOOKUP",
     ],
   },
   {
@@ -52,7 +52,7 @@ const levels = [
     icon: "/curriculum/level-03.png",
     title: "Advanced",
     items: [
-      "VLOOKUP",
+      "LOOKUP",
       "What-if Analysis",
       "Macros and VBA Programming",
       "Power Query",
